@@ -19,7 +19,7 @@ jupyter notebook TP1_GoT/TP1_GoT_KGE.ipynb
 
 A GPU is not required: everything works on a CPU, only more slowly.
 
-Cells marked **TODO** are yours to complete; questions in *italics* are to be answered in your report.
+The notebook is not graded and is not meant to be finished in one session: it is a playground. Cells marked **TODO** are yours to complete, each with a folded hint below it; questions in *italics* are there to make you think. Parts 0 to 7 follow the lecture; Parts 8 to 11 are there to explore.
 
 ## The TP 1 dataset
 
