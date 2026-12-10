@@ -12,6 +12,7 @@ Practical sessions and slides for a course on knowledge graphs and large languag
 | Session | Topic | Slides |
 | --- | --- | --- |
 | 1 | Knowledge graph embeddings | [`slides/Session1_KG_embeddings.pdf`](slides/Session1_KG_embeddings.pdf) |
+| 2 | Language models and knowledge graphs | [`slides/Session2_LLMs_and_KGs.pdf`](slides/Session2_LLMs_and_KGs.pdf) |
 
 ## Running TP 1
 
