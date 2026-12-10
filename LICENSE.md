@@ -58,6 +58,6 @@ same licence.
 *A Song of Ice and Fire* and its world are the property of George R. R. Martin. The data are used here for
 teaching purposes, without claim of ownership.
 
-## Notebook
+## Notebooks and slides
 
-The notebook was written for this course. Its terms of reuse are left to the author.
+The notebooks and the slides were written for this course. Their terms of reuse are left to the author.

@@ -1,11 +1,17 @@
 # Knowledge graphs and LLMs: hands-on material
 
-Practical sessions for a course on knowledge graphs and large language models.
+Practical sessions and slides for a course on knowledge graphs and large language models.
 
 | TP | Topic | Notebook |
 | --- | --- | --- |
 | TP 1 | Knowledge graph embeddings with PyKEEN, on a *A Song of Ice and Fire* knowledge graph | [`TP1_GoT/TP1_GoT_KGE.ipynb`](TP1_GoT/TP1_GoT_KGE.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SoulardThibaut/kg-llm-course-data/blob/main/TP1_GoT/TP1_GoT_KGE.ipynb) |
 | TP 2 | Language models and knowledge graphs: RAG, extraction, Graph RAG, text-to-SPARQL, on the same world | [`TP2_GoT/TP2_GoT_LLM_KG.ipynb`](TP2_GoT/TP2_GoT_LLM_KG.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SoulardThibaut/kg-llm-course-data/blob/main/TP2_GoT/TP2_GoT_LLM_KG.ipynb) |
+
+## Slides
+
+| Session | Topic | Slides |
+| --- | --- | --- |
+| 1 | Knowledge graph embeddings | [`slides/Session1_KG_embeddings.pdf`](slides/Session1_KG_embeddings.pdf) |
 
 ## Running TP 1
 
