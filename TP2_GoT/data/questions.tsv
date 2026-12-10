@@ -1,0 +1,15 @@
+qid	type	question	answer	keywords
+S1	single	Who is Catelyn Stark's husband?	Eddard Stark	Eddard
+S2	single	What are the words of House Tully?	Family, Duty, Honor	Family;Duty;Honor
+S3	single	What are the words of House Martell?	Unbowed, Unbent, Unbroken	Unbowed;Unbent;Unbroken
+S4	single	Who are the parents of Lyanna Stark?	Rickard Stark and Lyarra Stark	Rickard;Lyarra
+S5	single	Who orchestrated the Red Wedding?	Walder Frey, with Roose Bolton	Walder
+T1	two-hop	Who is the father of Eddard Stark's wife?	Hoster Tully	Hoster
+T2	two-hop	What are the words of the house Catelyn Stark was born into?	Family, Duty, Honor	Family;Duty;Honor
+T3	two-hop	Who is the mother of Robb Stark's father?	Lyarra Stark	Lyarra
+T4	two-hop	Who is the husband of Catelyn Stark's younger sister?	Jon Arryn	Jon Arryn
+T5	two-hop	What is the official motto of the house of Joffrey Baratheon's mother?	Hear Me Roar!	Hear Me Roar
+G1	global	List the Great Houses described in the documents together with their seats.	Stark: Winterfell; Lannister: Casterly Rock; Baratheon: Storm's End; Tully: Riverrun; Arryn: the Eyrie; Greyjoy: Pyke; Tyrell: Highgarden; Martell: Sunspear	Winterfell;Casterly Rock;Storm's End;Riverrun;Eyrie;Pyke;Highgarden;Sunspear
+G2	global	Which characters described in the documents were killed at the Red Wedding?	Robb Stark and Catelyn Stark	Robb;Catelyn
+G3	global	Which children of King Aerys II Targaryen are mentioned in the documents?	Rhaegar, Viserys and Daenerys	Rhaegar;Viserys;Daenerys
+G4	global	What are the main themes that connect the stories told in these documents?	Open question: judge manually (e.g. war for the Iron Throne, family loyalty and betrayal, the Starks' downfall)	

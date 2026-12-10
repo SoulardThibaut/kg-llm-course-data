@@ -1,0 +1,215 @@
+h	r	t	doc_id
+Catelyn Stark	FATHER	Hoster Tully	d01
+Catelyn Stark	MOTHER	Minisa Whent	d01
+Catelyn Stark	SPOUSE	Eddard Stark	d01
+Robb Stark	CHILD	Catelyn Stark	d01
+Sansa Stark	CHILD	Catelyn Stark	d01
+Arya Stark	CHILD	Catelyn Stark	d01
+Bran Stark	CHILD	Catelyn Stark	d01
+Rickon Stark	CHILD	Catelyn Stark	d01
+Robb Stark	FATHER	Eddard Stark	d02
+Robb Stark	MOTHER	Catelyn Tully	d02
+Eddard Stark	SPOUSE	Catelyn Tully	d02
+Robb Stark	CHILD	Arya Stark	d02
+Robb Stark	CHILD	Sansa Stark	d02
+Robb Stark	CHILD	Bran Stark	d02
+Robb Stark	MEMBER_OF	House Stark	d02
+Robb Stark	HAS_SEAT	Winterfell	d02
+Robb Stark	HAS_SEAT	the north	d02
+Sansa Stark	FATHER	Eddard Stark	d03
+Sansa Stark	MOTHER	Catelyn Stark	d03
+Catelyn Stark	SPOUSE	Eddard Stark	d03
+Robb Stark	CHILD	Sansa Stark	d03
+Bran Stark	CHILD	Sansa Stark	d03
+Rickon Stark	CHILD	Sansa Stark	d03
+Arya Stark	FATHER	Eddard Stark	d04
+Arya Stark	MOTHER	Catelyn Tully	d04
+Arya Stark	CHILD	Eddard Stark	d04
+Arya Stark	CHILD	Catelyn Tully	d04
+Arya Stark	SIBLING	Robb Stark	d04
+Arya Stark	SIBLING	Bran Stark	d04
+Arya Stark	SIBLING	Rickon Stark	d04
+Arya Stark	SIBLING	Jon Snow	d04
+Arya Stark	SIBLING	Sansa Stark	d04
+Arya Stark	MEMBER_OF	House Stark	d04
+Brandon Stark	FATHER	Eddard Stark	d05
+Brandon Stark	MOTHER	Catelyn Tully	d05
+Eddard Stark	SPOUSE	Catelyn Tully	d05
+Bran Stark	FATHER	Eddard Stark	d05
+Bran Stark	MOTHER	Catelyn Tully	d05
+Catelyn Tully	SPOUSE	Eddard Stark	d05
+Rickon Stark	FATHER	Eddard Stark	d06
+Rickon Stark	MOTHER	Catelyn Stark	d06
+Eddard Stark	SPOUSE	Catelyn Stark	d06
+Jon Snow	FATHER	Eddard Stark	d07
+Eddard Stark	SPOUSE	Catelyn Stark	d07
+Robb Stark	CHILD	Eddard Stark	d07
+Sansa Stark	CHILD	Eddard Stark	d07
+Arya Stark	CHILD	Eddard Stark	d07
+Bran Stark	CHILD	Eddard Stark	d07
+Rickon Stark	CHILD	Eddard Stark	d07
+Lyanna Stark	FATHER	Rickard Stark	d08
+Lyanna Stark	MOTHER	Lyarra Stark	d08
+Brandon Stark	CHILD	Lyanna Stark	d08
+Eddard Stark	CHILD	Lyanna Stark	d08
+Benjen Stark	CHILD	Lyanna Stark	d08
+Benjen Stark	FATHER	Lord Rickard Stark	d09
+Benjen Stark	MOTHER	Lady Lyarra Stark	d09
+Lord Rickard Stark	SPOUSE	Lady Lyarra Stark	d09
+Rickard Stark	FATHER	Edwyle Stark	d10
+Rickard Stark	MOTHER	Marna Locke	d10
+Rickard Stark	CHILD	Eddard Stark	d10
+Rickard Stark	CHILD	Brandon Stark	d10
+Rickard Stark	CHILD	Lyanna Stark	d10
+Rickard Stark	CHILD	Benjen Stark	d10
+Rhaegar Targaryen	FATHER	King Aerys II Targaryen	d13
+Rhaegar Targaryen	MOTHER	Queen Rhaella	d13
+King Aerys II Targaryen	SPOUSE	Queen Rhaella	d13
+Rhaegar Targaryen	KILLED_BY	Robert Baratheon	d13
+Rhaegar Targaryen	MEMBER_OF	House Targaryen	d13
+Aerys II Targaryen	MEMBER_OF	House Targaryen	d14
+Rhaegar Targaryen	CHILD	Aerys II Targaryen	d14
+Viserys Targaryen	CHILD	Aerys II Targaryen	d14
+Daenerys Targaryen	CHILD	Aerys II Targaryen	d14
+Tyrion Lannister	MEMBER_OF	House Lannister	d15
+Tyrion Lannister	FATHER	Tywin Lannister	d15
+Tyrion Lannister	MOTHER	Lady Joanna Lannister	d15
+Tywin Lannister	SPOUSE	Lady Joanna Lannister	d15
+Queen Cersei Lannister	FATHER	Lord Tywin Lannister	d16
+Queen Cersei Lannister	MOTHER	Lady Joanna Lannister	d16
+Lord Tywin Lannister	SPOUSE	Lady Joanna Lannister	d16
+Queen Cersei Lannister	CHILD	Prince Joffrey	d16
+Queen Cersei Lannister	CHILD	Princess Myrcella	d16
+Queen Cersei Lannister	CHILD	Prince Tommen	d16
+Jaime Lannister	FATHER	Tywin Lannister	d17
+Jaime Lannister	MOTHER	Joanna Lannister	d17
+Tywin Lannister	SPOUSE	Joanna Lannister	d17
+Tywin Lannister	FATHER	Lord Tytos Lannister	d18
+Tywin Lannister	HAS_SEAT	House Lannister	d18
+Tywin Lannister	HAS_WORDS	Unknown (not mentioned in the text)	d18
+Tywin Lannister	SPOUSE	Joanna Lannister	d18
+Tywin Lannister	CHILD	Queen Cersei Lannister	d18
+Tywin Lannister	CHILD	Ser Jaime Lannister	d18
+Tywin Lannister	CHILD	Tyrion Lannister	d18
+Prince Joffrey Baratheon	FATHER	King Robert I Baratheon	d19
+Prince Joffrey Baratheon	MOTHER	Queen Cersei Lannister	d19
+King Robert I Baratheon	SPOUSE	Queen Cersei Lannister	d19
+Prince Joffrey Baratheon	CHILD	Princess Myrcella Baratheon	d19
+Prince Joffrey Baratheon	CHILD	Prince Tommen Baratheon	d19
+Prince Joffrey Baratheon	MEMBER_OF	House Baratheon of King's Landing	d19
+Tommen Baratheon	FATHER	King Robert I Baratheon	d20
+Tommen Baratheon	MOTHER	Queen Cersei Lannister	d20
+Tommen Baratheon	SIBLING	Prince Joffrey	d20
+Tommen Baratheon	SIBLING	Princess Myrcella	d20
+Tommen Baratheon	MEMBER_OF	House Baratheon of King's Landing	d20
+Lord Eddard Stark	SPOUSE	Catelyn Stark	d20
+Catelyn Stark	CHILD	Arya Stark	d20
+Arya Stark	FATHER	Eddard Stark	d20
+Robert I Baratheon	HAS_SEAT	House Baratheon of King's Landing	d21
+Robert I Baratheon	KILLED_BY	King Aerys II Targaryen	d21
+Robert I Baratheon	HAS_WORDS	The Usurper	d21
+Robert I Baratheon	HAS_WORDS	The Demon of the Trident	d21
+Robert I Baratheon	SPOUSE	Cersei Lannister	d21
+Stannis Baratheon	SPOUSE	Cassana Estermont	d22
+Stannis Baratheon	FATHER	Steffon Baratheon	d22
+Stannis Baratheon	HAS_SEAT	House Baratheon of Dragonstone	d22
+Stannis Baratheon	HAS_SEAT	Dragonstone	d22
+Balon Greyjoy	FATHER	Quellon Greyjoy	d25
+Balon Greyjoy	SPOUSE	Lady of House Sunderly	d25
+Balon Greyjoy	CHILD	Asha Greyjoy	d25
+Balon Greyjoy	CHILD	Theon Greyjoy	d25
+Brienne Tarth	FATHER	Selwyn Tarth	d26
+Selwyn Tarth	MEMBER_OF	House Tarth	d26
+Brienne Tarth	CHILD	Lord Selwyn Tarth	d26
+Samwell Tarly	FATHER	Randyll Tarly	d31
+Samwell Tarly	MOTHER	Melessa Florent	d31
+Randyll Tarly	SPOUSE	Melessa Florent	d31
+Olenna Tyrell	MOTHER	Mace Tyrell	d34
+Olenna Tyrell	HAS_SEAT	Highgarden	d34
+Olenna Tyrell	HAS_WORDS	Queen of Thorns	d34
+Luthor Tyrell	SPOUSE	Olenna Tyrell	d34
+Oberyn Martell	MEMBER_OF	House Martell	d35
+Doran Martell	SPOUSE	Lady Lysa Arryn	d35
+Oberyn Martell	HAS_SEAT	House Martell	d35
+Oberyn Martell	HAS_WORDS	House Martell	d35
+Oberyn Martell	KILLED_BY	Lord Mace Tyrell	d35
+Doran Martell	SPOUSE	Mellario	d36
+Doran Martell	CHILD	Arianne	d36
+Doran Martell	CHILD	Quentyn	d36
+Doran Martell	CHILD	Trystane	d36
+Doran Martell	MEMBER_OF	House Martell	d36
+Roose Bolton	HAS_SEAT	Dreadfort	d37
+Roose Bolton	MEMBER_OF	House Bolton	d37
+Roose Bolton	HAS_WORDS	A peaceful land, a quiet people	d37
+Walder Frey	MEMBER_OF	House Frey	d39
+Walder Frey	HAS_SEAT	The Twins	d39
+Hoster Tully	SPOUSE	Lady Minisa Whent	d40
+Hoster Tully	CHILD	Catelyn	d40
+Hoster Tully	CHILD	Lysa	d40
+Hoster Tully	CHILD	Edmure	d40
+Lysa Arryn	MOTHER	Hoster Tully	d41
+Lysa Arryn	SPOUSE	Jon Arryn	d41
+Lysa Arryn	CHILD	Lady Regent of the Vale of Arryn	d41
+Jon Arryn	FATHER	Lord Jasper Arryn	d42
+Jon Arryn	CHILD	Lord Robert Arryn	d42
+Jon Arryn	CHILD	Lord Eddard Stark	d42
+Jon Arryn	SPOUSE	Lady Lysa Arryn	d42
+Lord Jasper Arryn	SPOUSE	Lady Lysa Arryn	d42
+Lord Jasper Arryn	CHILD	Ronnel Arryn	d42
+Lord Jasper Arryn	CHILD	Alys Arryn	d42
+Davos Seaworth	MEMBER_OF	House Seaworth	d44
+Davos Seaworth	HAS_SEAT	House Seaworth	d44
+Davos Seaworth	HAS_WORDS	A black ship with an onion on the sails upon a grey field.	d44
+House Stark	HAS_SEAT	Winterfell	d46
+House Stark	HAS_WORDS	Winter Is Coming	d46
+House Lannister	HAS_SEAT	Casterly Rock	d47
+House Lannister	HAS_WORDS	Hear Me Roar!	d47
+House Lannister	HAS_WORDS	A Lannister always pays his debts.	d47
+House Lannister	MEMBER_OF	House Casterly	d47
+House Lannister	KILLED_BY	Aegon the Conqueror	d47
+Tywin Lannister	CHILD	Cersei Lannister	d47
+Tywin Lannister	CHILD	Ser Jaime Lannister	d47
+Tywin Lannister	CHILD	Tyrion Lannister	d47
+Cersei Lannister	CHILD	King Robert I Baratheon	d47
+House Baratheon of Storm's End	HAS_WORDS	Ours is the Fury	d48
+House Baratheon of Storm's End	MEMBER_OF	House Baratheon	d48
+House Baratheon of Storm's End	KILLED_BY	House Targaryen	d48
+House Targaryen	MEMBER_OF	House Valyria	d49
+House Targaryen	HAS_SEAT	Dragonstone	d49
+House Targaryen	HAS_SEAT	Aegonfort	d49
+House Targaryen	HAS_SEAT	Red Keep	d49
+House Targaryen	HAS_SEAT	Summerhall	d49
+House Tully	HAS_WORDS	Family, Duty, Honor	d50
+House Arryn of the Eyrie	HAS_SEAT	Eyrie	d51
+House Arryn of the Eyrie	HAS_SEAT	Gates of the Moon	d51
+House Arryn of the Eyrie	HAS_WORDS	As High as Honor	d51
+House Greyjoy	HAS_SEAT	House Pyke	d52
+House Greyjoy	HAS_WORDS	We Do Not Sow	d52
+Lord Eddard Stark	SPOUSE	Catelyn Stark	d52
+Arya Stark	FATHER	Eddard Stark	d52
+Arya Stark	MOTHER	Catelyn Stark	d52
+House Tyrell	HAS_SEAT	House Gardener	d53
+House Tyrell	MEMBER_OF	House Gardener	d53
+House Nymeros Martell	HAS_WORDS	Unbowed, Unbent, Unbroken	d54
+House Martell	MEMBER_OF	House Nymeros Martell	d54
+Nymeros Martell	KILLED_BY	First Men	d54
+Nymeros Martell	SPOUSE	Nymeria	d54
+Nymeria	SPOUSE	Mors Martell	d54
+House Bolton	MEMBER_OF	House First Men	d55
+House Bolton	HAS_SEAT	Dreadfort	d55
+House Bolton	HAS_WORDS	Our Blades Are Sharp	d55
+House Bolton	KILLED_BY	Jon Snow (House Umber)	d55
+House Frey	HAS_SEAT	The Twins	d56
+House Frey	HAS_WORDS	not mentioned in the books	d56
+Walder Frey	SPOUSE	Lady Cassel Frey	d56
+Walder Frey	CHILD	Lady Cassel Frey	d56
+Casterly Rock	HAS_SEAT	House Lannister	d58
+Edmure Tully	MEMBER_OF	House Tully	d61
+Roslin Frey	MEMBER_OF	House Frey	d61
+Lord Walder Frey	HAS_SEAT	The Twins	d61
+Roose Bolton	HAS_SEAT	House Bolton	d61
+Robb Stark	MOTHER	Catelyn Stark	d61
+Catelyn Stark	SPOUSE	Eddard Stark	d61
+Walder Frey	HAS_SEAT	House Frey	d61
+Lord Roose Bolton	HAS_SEAT	House Bolton	d61
+Jeyne Westerling	MEMBER_OF	House Westerling	d61

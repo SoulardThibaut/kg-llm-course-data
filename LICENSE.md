@@ -43,6 +43,16 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
+## Text from A Wiki of Ice and Fire (TP 2)
+
+`TP2_GoT/data/corpus.jsonl` contains excerpts (the first ~3,000 characters) of pages of *A Wiki of Ice and Fire*
+(<https://awoiaf.westeros.org>), whose text is available under the
+Creative Commons Attribution-ShareAlike licence (CC BY-SA, <https://creativecommons.org/licenses/by-sa/>), as stated on the wiki's copyright page.
+The URL of each source page is given in the `url` field of each document; the authors are the contributors to those pages
+(see their history on the wiki). The excerpts are the plain text of each page, cut to length; no other change was made.
+`TP2_GoT/data/extracted_reference.tsv`, which was derived from these excerpts by a language model, is shared under the
+same licence.
+
 ## *A Song of Ice and Fire*
 
 *A Song of Ice and Fire* and its world are the property of George R. R. Martin. The data are used here for
